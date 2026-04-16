@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {margin: 0; padding: 0; box-sizing: border-box; font-family: sans-serif;}
+        .header__container{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 10%;
+        } 
+
+        .logo{font-size: 24px; font-weight: bold;}
+        .logo span{color: orange;}
+
+        .nav{display: flex; align-items: center; gap: 30px;}
+        .nav__list{display: flex; list-style: none; gap: 20px;}
+        .nav__link{text-decoration: none; color: #555; font-size: 14px; transition: 0.3s;}
+
+        .nav__auth{
+            padding: 8px 20px;
+            border: 1px solid royalblue;
+            caret-color: royalblue;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .hero{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px 10%;
+            min-height: 80vh;
+            position: relative;
+        }
+
+        .hero_content{flex: 1;}
+        .hero__title{font-size: 48px; color: #333; line-height: 1.2; margin-bottom: 20px;}
+        .hero__description{color: #777; margin-bottom: 30px; line-height: 1.6;}
+
+        .hero__buttons{display: flex; gap: 15px;}
+        .btn{padding: 12px 15px; border-radius: 5px; cursor: pointer; border: none;
+        font-weight: bold;}
+
+        .btn--primary{background: royalblue; color: white;}
+        .btn--outline{background: #f0f0f0; color: #333;}
+
+        .hero__image{flex: 1; text-align: right;}
+        .hero__phone{width: 80%; max-width: 400px;}
+        .logo span{color: red;}
+
+        .hero__scroll{
+            position: absolute;
+            bottom: 20px; left: 50%; 
+            transform: translateX(-50%);
+            color: #999;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <div class="logo"><span>iT</span>Live</div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">Contact</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">Main</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">Footer</a></li>
+                </ul>
+                <a href="#" class="nav__auth">Sign In</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero__content">
+                <h1 class="hero__title">Build Your sucsess <br> with our app</h1>
+                <p class="hero__description">Discover the best features to boost your productivity. <br> Get started today and experience the difference.</p>
+                <div class="hero__buttons">
+                    <button class="btn btn--primary">Get Started</button>
+                    <button class="btn btn--outline">Watch Video</button>
+                </div>
+                
+            </div>
+            <div class="hero__image">
+                    <img src="https://www.dxomark.com/wp-content/uploads/medias/post-125834/Apple-iPhone-14_FINAL_featured-image-packshot-review.jpg" alt="Phone" class="hero__phone">
+                </div>
+                <div class="hero__scroll">
+                    <span class="hero__scroll-text">∨ Scroll down</span>
+                </div>
+        </section>
+    </main>
+</body>
+</html>
